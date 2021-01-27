@@ -6,12 +6,12 @@ MVP features
     -Users can sign up, sign in, log out
     -Users can use a demo login to try the site
     -Users can't use certain features without logging in
-## 3. Restaurants
+## 3. Restaurants - interaction
     - Users can filter/search for restaurants
     - Users can add a restaurant that exists to their profile
     - Users can visit restaurant links for aditional information
     - Logged in users may view recommended restaurants
-## 4. Bookshelves ///-our lists of visited, favorited, want to visit, etc.///
+## 4. Restaurant collection 
     - Logged in users have access to saved tables of visited, favorited, etc. - your restaurants
     - Logged in users may edit(add/remove) restaurants from these tables
 ## 5. Reviews ///-ratings///
