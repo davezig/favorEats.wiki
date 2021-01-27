@@ -14,7 +14,9 @@ Minimum Viable Product Feature List
 
 - User can view a list of their restaurants on home page
 
-- Logged in user can click on a restaurant to go to it - can view personal ratings/notes
+- Logged in user can click on a restaurant to go to it - can view personal ratings/note
+
+## 4
 
 
 - Logged in user can click links to view categories of restaurants (based on location and type) - will take you to a list of restaurants that match the category - can add restaurant to their list
