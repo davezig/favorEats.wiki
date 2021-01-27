@@ -7,7 +7,6 @@ MVP features
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in
 ## 3. Restaurants - interaction
-- Users can filter/search for restaurants
 - Users can add a restaurant that exists to their profile
 - Users can visit restaurant links for aditional information
 - Logged in users may view recommended restaurants
@@ -30,3 +29,4 @@ MVP features
 ## 8. BONUS
 - BONUS: Search across multiple models
 - BONUS: Tags *-filter*
+- BONUS: Users can filter/search for restaurants
