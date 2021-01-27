@@ -9,7 +9,6 @@ MVP features
 ## 3. Restaurants - interaction
 - Users can add a restaurant that exists to their profile
 - Users can visit restaurant links for aditional information
-- Logged in users may view recommended restaurants
 ## 4. Restaurant collection 
 - Logged in users have access to saved tables of visited, favorited, etc. - your restaurants
 - Logged in users may edit(add/remove) restaurants from these tables
@@ -30,3 +29,4 @@ MVP features
 - BONUS: Search across multiple models
 - BONUS: Tags *-filter*
 - BONUS: Users can filter/search for restaurants
+- BONUS: Logged in users may view recommended restaurants
