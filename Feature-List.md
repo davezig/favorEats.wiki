@@ -9,14 +9,18 @@ MVP features
 ## 3. Restaurants - interaction
 - Users can add a restaurant that exists to their profile
 - Users can visit restaurant links for aditional information
+- Home page that displays top restaurants
 ## 4. Restaurant collection 
 - Logged in users have access to saved tables of visited, favorited, etc. - your restaurants
 - Logged in users may edit(add/remove) restaurants from these tables
-## 5. Reviews ///-ratings///
-- Logged in users may rate a restaurant
-- Logged in users may leave reviews on restaurants
-## 6. Visited Status(want to visit, have visited, favorited etc.)
 - Logged in users can assign a *Status* to resturants (same as read status)
+
+## 5. Ratings
+- Logged in users may rate a restaurant
+
+## 6. Reviews
+- Logged in users may leave reviews on restaurants
+
 ## 7. A production README file for your GitHub repository containing
 - Brief explanation of what the app is and does
 - Link to live site
