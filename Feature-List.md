@@ -8,6 +8,7 @@ MVP features
     -Users can't use certain features without logging in
 ## 3. Restaurants
     - Users can filter/search for restaurants
+    - Users can add a restaurant that exists to their profile
     - Users can visit restaurant links for aditional information
     - Logged in users may view recommended restaurants
 ## 4. Bookshelves ///-our lists of visited, favorited, want to visit, etc.///
