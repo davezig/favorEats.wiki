@@ -11,13 +11,13 @@ MVP features
     - Users can visit restaurant links for aditional information
     - Logged in users may view recommended restaurants
 ## 4. Bookshelves ///-our lists of visited, favorited, want to visit, etc.///
-    - Logged in users have access to saved tables of visited, favorited, etc.
+    - Logged in users have access to saved tables of visited, favorited, etc. - your restaurants
     - Logged in users may edit(add/remove) restaurants from these tables
 ## 5. Reviews ///-ratings///
     - Logged in users may rate a restaurant
     - Logged in users may leave reviews on restaurants
 ## 6. Visited Status(want to visit, have visited, favorited etc.)
-    - Logged in users can assign a *Status* to resturants
+    - Logged in users can assign a *Status* to resturants (same as read status)
 ## 7. A production README file for your GitHub repository containing
     - Brief explanation of what the app is and does
     - Link to live site
