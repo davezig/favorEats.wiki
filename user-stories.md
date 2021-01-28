@@ -1,6 +1,6 @@
 ## Login
 ​
-As an **unauthorized user**, I want to **be able to login to the website via
+As an **unauthorized user**(before I login), I want to **be able to login to the website via
 a form**, so that I can **access my private information**.
 ​
 ### Questions
@@ -14,13 +14,13 @@ a form**, so that I can **access my private information**.
 - Will we allow OAuth authentication via a third party?
   - Not yet -- maybe in a future story
 - What happens if the user doesn't exist yet?
-  - Display the message ```Invalid Login :( please try again.```
+  - Display the message ```Invalid Login :( please try again.``` - ```Don't have an account?``` link to sign up
 - What happens if the user enters the wrong password?
   - Display the message ```Invalid Login :( please try again.```
 - Should this story include allowing a user to reset their password?
   - Not yet -- maybe in a future story
 - Should logging in use session-based or use token-based authentication?
-  - We will use token-based auth for now
+  - not sure yet
 ​
 ### Acceptance Criteria
 ​
