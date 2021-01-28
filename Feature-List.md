@@ -7,10 +7,10 @@ MVP features
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in
 ## 3. Restaurants - interaction
-- Users can add a restaurant that exists to their profile
 - Users can visit restaurant links for aditional information
 - Home page that displays top restaurants
 ## 4. Restaurant collection 
+- Users can add a restaurant that exists to their profile
 - Logged in users have access to saved tables of visited, favorited, etc. - your restaurants
 - Logged in users may edit(add/remove) restaurants from these tables
 - Logged in users can assign a *Status* to resturants (same as read status)
