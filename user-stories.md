@@ -52,7 +52,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website
 via a signup form**, so that I can **access favorEats**.
 ​
 ### Questions
-​
+​   
 - Will the user enter a username and an email address to signup?
   - The user will use email and username to signup.
 - Will we confirm their password during signup?
@@ -112,18 +112,18 @@ on this device**.
 ​
 ### Questions
 - What will the logout route be?
- - `/logout` redirected to `/`
+  - `/logout` redirected to `/`
 - Where will the logout button be located?
- - In the navigation bar.
+  - In the navigation bar.
 - Will the user be logged out due to inactivity?
- - No
+  - No
 - Will logging out securely delete all authentication for the session?
- - Yes
+  - Yes
 
 ### Acceptance Criteria
 1. **Given** that I am a **logged-in user**
- - **When** 
- - **Then**  
+   - **When** 
+   - **Then**  
 ​
 ## See all the Restaurants
 ​
@@ -132,17 +132,17 @@ as a list on the homepage**.
 
 ### Questions
 - Will the user be able to click on a restaurant to view restaurant information?
- - Yes, the user will be taken that restaurants page.
+  - Yes, the user will be taken that restaurants page.
 - What will the route be for the restaurant?
- - `/restaurant/id`
+  - `/restaurant/id`
 - Will the user be able to comment and rate the restaurant?
- - Yes
+  - Yes
 - Will the user be able to set visited status for the restaurant?
- - Yes, users will be able to set ('favorite, visited, etc.)
+  - Yes, users will be able to set ('favorite, visited, etc.)
 - Will the user be able to see personal restaurant lists on homepage?
- - Yes
+  - Yes
 - Will the user be able to filter restaurants?
- - Yes
+  - Yes
 
 ### Acceptance Criteria
 ​
