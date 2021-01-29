@@ -98,11 +98,11 @@ the trouble of creating a new account**.
 ​
 ### Questions
 - Will the demo user be able to search restaurants?
- - The demo user will be able to filter results.
+  - The demo user will be able to filter results.
 - Will the demo user be allowed to save restaurants to personal lists?
- - The demo user will not have access to personal lists.
+  - The demo user will not have access to personal lists.
 - Will the user be allowed view ratings and reviews for restaurant?
- - 
+  - 
 ​
 ## Logout
 ​
