@@ -49,17 +49,24 @@ a form**, so that I can **access my private information**.
 ## Signup
 ​
 As an **unauthorized user**, I want to **be able to sign up for the website
-via a signup form**, so that I can **access Bluebird**.
+via a signup form**, so that I can **access favorEats**.
 ​
 ### Questions
 ​
 - Will the user enter a username and an email address to signup?
+ - The user will use email and username to signup.
 - Will we confirm their password during signup?
+ - Yes
 - What routes should we use for signup?
+ - /signup
 - Where should the user be redirected after signup?
+ - /
 - Will we allow OAuth authentication via a third party?
+ - maybe?
 - What happens if the user with the username or email already exists?
+ - Error message of "username or email already exits"
 - What happens if the user enters the wrong password confirmation?
+ - User will be asked to re-enter password
 ​
 ### Acceptance Criteria
 ​
@@ -84,12 +91,18 @@ via a signup form**, so that I can **access Bluebird**.
 ​
 ## Demo User
 ​
-As a **first-time user who just wants to demo Bluebird**, I want to **be able to
+As a **first-time user who just wants to demo favorEats**, I want to **be able to
 try out the site with a demo user login via a single button click on the login
-and signup form**, so that I can **access Bluebird without having to go through
+and signup form**, so that I can **access favorEats without having to go through
 the trouble of creating a new account**.
 ​
-...Questions and Acceptance Criteria
+### Questions
+- Will the demo user be able to search restaurants?
+ - The demo user will be able to filter results.
+- Will the demo user be allowed to save restaurants to personal lists?
+ - The demo user will not have access to personal lists.
+- Will the user be allowed view ratings and reviews for restaurant?
+ - 
 ​
 ## Logout
 ​
@@ -97,15 +110,43 @@ As a **logged-in user**, I want to **logout via a button on the navigation
 bar**, so that I can **hide my account information to the rest of the users
 on this device**.
 ​
-...Questions and Acceptance Criteria
+### Questions
+- What will the logout route be?
+ - `/logout` redirected to `/`
+- Where will the logout button be located?
+ - In the navigation bar.
+- Will the user be logged out due to inactivity?
+ - No
+- Will logging out securely delete all authentication for the session?
+ - Yes
+
+### Acceptance Criteria
+1. **Given** that I am a **logged-in user**
+ - **When** 
+ - **Then**  
 ​
-## See all the Chirps
+## See all the Restaurants
 ​
-As a **logged-in user**, I want to **see all the chirps that users have made
-in Bluebird as a list on the homepage**, so that I can **see what are on other
-users' minds**.
+As a **logged-in user**, I want to **see all the restaurants
+as a list on the homepage**.
+
+### Questions
+- Will the user be able to click on a restaurant to view restaurant information?
+ - Yes, the user will be taken that restaurants page.
+- What will the route be for the restaurant?
+ - `/restaurant/id`
+- Will the user be able to comment and rate the restaurant?
+ - Yes
+- Will the user be able to set visited status for the restaurant?
+ - Yes, users will be able to set ('favorite, visited, etc.)
+- Will the user be able to see personal restaurant lists on homepage?
+ - Yes
+- Will the user be able to filter restaurants?
+ - Yes
+
+### Acceptance Criteria
 ​
-...Questions and Acceptance Criteria
+
 ​
 ## Create a Chirp
 ​
