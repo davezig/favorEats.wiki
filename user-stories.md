@@ -4,7 +4,7 @@ As an **unauthorized user**(before I login), I want to **be able to login to the
 a form**, so that I can **access my private information**.
 ​
 ### Questions
-​
+  ​
 - Will the user enter a username or an email address to login?
   - User will login via email and password
 - What routes should we use for login?
@@ -54,19 +54,19 @@ via a signup form**, so that I can **access favorEats**.
 ### Questions
 ​
 - Will the user enter a username and an email address to signup?
- - The user will use email and username to signup.
+  - The user will use email and username to signup.
 - Will we confirm their password during signup?
- - Yes
+  - Yes
 - What routes should we use for signup?
- - /signup
+  - /signup
 - Where should the user be redirected after signup?
- - /
+  - /
 - Will we allow OAuth authentication via a third party?
- - maybe?
+  - maybe?
 - What happens if the user with the username or email already exists?
- - Error message of "username or email already exits"
+  - Error message of "username or email already exits"
 - What happens if the user enters the wrong password confirmation?
- - User will be asked to re-enter password
+  - User will be asked to re-enter password
 ​
 ### Acceptance Criteria
 ​
