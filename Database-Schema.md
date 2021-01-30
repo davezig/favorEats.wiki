@@ -4,53 +4,69 @@ Schema for PostgresQL using Sequelize ORM
 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |
-| `hashedPassword`  | string    | not null                  |
-| `createdAt`       | datetime  | not null                  |
-| `updatedAt`       | datetime  | not null                  |
+| `id`              | integer   | not null, primary key, increment   |
+| `username`        | string(20)    | not null, unique |
+| `email`           | string(50)    | not null, unique |
+| `hashedPassword`  | string(10)    | not null                  |
+| `createdAt`       | timestamp  | not null                  |
+| `updatedAt`       | timestamp  | not null                  |
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Chirps` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association
-  
-## `Chirps`
+- Sequelize `hasMany` `Restaurants` association
+- Sequelize `hasMany` `Comments` association
+- Sequelize `hasMany` `Ratings` association
+
+## `Restaurants`
 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `authorId`           | integer   | not null, indexed, foreign key |
-| `createdAt`          | datetime  | not null                       |
-| `updatedAt`          | datetime  | not null                       |
+| `name`               | string(100)    | not null                       |
+| `description`        | string(300)    | not null                       |
+| `locationId`         | integer   | not null, foreign key |
+| `categoryId`         | integer  | not null, foreign key                |
+| `createdAt`          | timestamp  | not null                       |
+| `updatedAt`          | timestamp  | not null                       |
 
-- `authorId` references `Users` table
-- index on `authorId`
-- Sequelize `belongsTo` `Users` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
+- `locationId` references `Locations` table
+- `categoryId` references `Categories` table
+- Sequelize `belongsTo` `Category` association
+- Sequelize `belongsTo` `Location` association
+
   
-## `Likes`
+## `Categories`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `userId`          | integer   | not null, indexed, foreign key |
-| `chirpId`         | integer   | not null, indexed, foreign key |
+| `name`            | string(30)  | not null |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `userId` references `Users` table
-- `chirpId` references `Chirps` table
-- unique index on `[chirpId, userId]`
-- Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Chirps` association
+- Sequelize `hasMany` `Restaurants` association
 
-> unique index on `[chirpId, userId]` will only not allow a chirp to be liked by
-the same user more than once.
+## `Locations`
 
-> We don't need a separate index for `chirpId` or `userId` because the index
-on `[chirpId, userId]` adds it for us.
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `streetAddress`     | string(50)  | not null |
+| `city`            | string(20)  | not null |
+| `state`            | string(2)  | not null |
+| `zipCode`            | string(5)  | not null |
+| `createdAt`       | datetime  | not null                       |
+| `updatedAt`       | datetime  | not null                       |
+
+- Sequelize `hasMany` `Restaurants` association
+
+## `visitedRestaurants`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `usersId`         | integer   | not null, foreign key |
+| `restaurantId`    | integer   | not null, foreign key|
+
+- Sequelize `belongsToMany` `Users` through `visitedRestaurants`
+- Sequelize `belongsToMany` `Restaurants` through `visitedRestaurants`
