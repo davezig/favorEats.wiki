@@ -70,3 +70,38 @@ Schema for PostgresQL using Sequelize ORM
 
 - Sequelize `belongsToMany` `Users` through `visitedRestaurants`
 - Sequelize `belongsToMany` `Restaurants` through `visitedRestaurants`
+
+## `wantToVisit`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `usersId`         | integer   | not null, foreign key |
+| `restaurantId`    | integer   | not null, foreign key|
+
+- Sequelize `belongsToMany` `Users` through `wantToVisit`
+- Sequelize `belongsToMany` `Restaurants` through `wantToVisit`
+
+## `Comments`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `comment`          | string(280)   | not null         |
+| `usersId`         | integer   | not null, foreign key |
+| `restaurantId`    | integer   | not null, foreign key|
+
+- Sequelize `belongsTo` `Users`
+- Sequelize `belongsTo` `Restaurants`
+
+## `Ratings`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `rating`              | integer  | not null        |
+| `usersId`         | integer   | not null, foreign key |
+| `restaurantId`    | integer   | not null, foreign key|
+
+- Sequelize `belongsTo` `Users`
+- Sequelize `belongsTo` `Restaurants`
