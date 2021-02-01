@@ -21,7 +21,7 @@ This page displays the user's restaurant list
 
 # `/restaurants`
 * `GET /restaurants`
-* `GET /restaurants/want-to-visit
+* `GET /restaurants/want-to-visit`
 * `GET /restaurants/:id`
 * `POST /restaurants/:id/comments`
 * `DELETE /comments/:id` (maybe not delete)
