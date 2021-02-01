@@ -24,4 +24,4 @@ This page displays the user's restaurant list
 * `GET /restaurants/want-to-visit`
 * `GET /restaurants/:id`
 * `POST /restaurants/:id/comments`
-* `DELETE /comments/:id` (maybe not delete)
+* `DELETE /comments/:id`
