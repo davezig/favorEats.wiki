@@ -5,9 +5,9 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key, increment   |
-| `username`        | string(20)    | not null, unique |
+| `username`        | string(50)    | not null, unique |
 | `email`           | string(50)    | not null, unique |
-| `hashedPassword`  | string(10)    | not null                  |
+| `hashedPassword`  | string    | not null                  |
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
