@@ -13,14 +13,15 @@ This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
 
-# `/`
+# `/` (user home)
 This page displays the user's restaurant list
 * `GET /`
-* `PUT /restaurants/:id` - to update comments or ratings
+* `PUT /restaurants/:id` - to update comments or ratings want to visit (ask if this needs to be more specific) 
 * `DELETE /comments/:id` - to delete 
 
 # `/restaurants`
 * `GET /restaurants`
+* `GET /restaurants/want-to-visit
 * `GET /restaurants/:id`
 * `POST /restaurants/:id/comments`
-* `DELETE /comments/:id`
+* `DELETE /comments/:id` (maybe not delete)
