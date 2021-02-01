@@ -7,7 +7,7 @@ Schema for PostgresQL using Sequelize ORM
 | `id`              | integer   | not null, primary key, increment   |
 | `username`        | string(50)    | not null, unique |
 | `email`           | string(50)    | not null, unique |
-| `hashedPassword`  | string    | not null                  |
+| `hashedPassword`  | string.binary    | not null                  |
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
 
