@@ -23,28 +23,16 @@ Schema for PostgresQL using Sequelize ORM
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string(100)    | not null                       |
+| `category`               | string(50)    | not null                       |
+| `description`               | string(300)    | not null                       |
 | `streetAddress`     | string(50)  | not null |
 | `city`            | string(20)  | not null |
 | `state`            | string(2)  | not null |
 | `zipCode`            | string(5)  | not null |
-| `categoryId`         | integer  | not null, foreign key                |
 | `createdAt`          | timestamp  | not null                       |
 | `updatedAt`          | timestamp  | not null                       |
 
-- `categoryId` references `Categories` table
 - Sequelize `belongsTo` `Category` association
-
-  
-## `Categories`
-
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `name`            | string(30)  | not null |
-| `createdAt`       | datetime  | not null                       |
-| `updatedAt`       | datetime  | not null                       |
-
-- Sequelize `hasMany` `Restaurants` association
 
 
 ## `visitedRestaurants`
