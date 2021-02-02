@@ -24,11 +24,11 @@ Schema for PostgresQL using Sequelize ORM
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string(100)    | not null                       |
 | `category`               | string(50)    | not null                       |
-| `description`               | string(300)    | not null                       |
+| `description`               | string(500)    | not null                       |
 | `streetAddress`     | string(50)  | not null |
 | `city`            | string(20)  | not null |
 | `state`            | string(2)  | not null |
-| `zipCode`            | string(5)  | not null |
+| `zipCode`            | integer  | not null |
 | `createdAt`          | timestamp  | not null                       |
 | `updatedAt`          | timestamp  | not null                       |
 
@@ -40,7 +40,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `usersId`         | integer   | not null, foreign key |
+| `userId`         | integer   | not null, foreign key |
 | `restaurantId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
@@ -53,7 +53,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `usersId`         | integer   | not null, foreign key |
+| `userId`         | integer   | not null, foreign key |
 | `restaurantId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
@@ -67,7 +67,7 @@ Schema for PostgresQL using Sequelize ORM
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `comment`          | string(280)   | not null         |
-| `usersId`         | integer   | not null, foreign key |
+| `userId`         | integer   | not null, foreign key |
 | `restaurantId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
@@ -81,7 +81,7 @@ Schema for PostgresQL using Sequelize ORM
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `rating`              | integer  | not null        |
-| `usersId`         | integer   | not null, foreign key |
+| `userId`         | integer   | not null, foreign key |
 | `restaurantId`    | integer   | not null, foreign key|
 | `createdAt`       | timestamp  | not null                  |
 | `updatedAt`       | timestamp  | not null                  |
