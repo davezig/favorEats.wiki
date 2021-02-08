@@ -22,6 +22,7 @@
 - Pug
 - Express
 
+-----------------------------------
 
 * Notable Features:
 1. User authorization implemented for all routes with session auth. If a user is not logged in, they are unable to access any of the /restaurants routes and they will not be able to reach the home page. 
