@@ -15,7 +15,7 @@
 - morgan
 - express-session
 - connect-session-sequelize
-
+---------------------------------
 - JavaScript
 - HTML
 - CSS
