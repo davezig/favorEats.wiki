@@ -31,7 +31,7 @@
 2. Querying the database correctly was a challenge at first due to dealing with multiple joins tables in our database. We figured out a way to alias one of the joins tables, which allowed us to query for both 'visited restaurants' and 'want to visit restaurants' at the same time. We ended up utilizing this strategy for many other queries, including the individual pages for the restaurants. 
 
 Notable Code: 
-
+```
 const removeVisitedButton = document.querySelectorAll(".remove-visited-button");
 const visitedRestaurantInfo = document.querySelectorAll(".visited-restaurant");
 document.addEventListener("DOMContentLoaded", async (event) => {
@@ -69,3 +69,4 @@ document.addEventListener("DOMContentLoaded", async (event) => {
     });
   });
 });
+```
