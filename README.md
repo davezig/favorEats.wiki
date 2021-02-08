@@ -22,6 +22,7 @@
 - Pug
 - Express
 
+
 - Notable Features:
 1. User authorization implemented for all routes with session auth. If a user is not logged in, they are unable to access any of the /restaurants routes and they will not be able to reach the home page. 
 2. Comments and Ratings: a logged-in user can navigate to a specific restaurant page by clicking on the link or image, which takes them to the /restaurants/:id route. Here the restaurant info is displayed, including an average rating displayed in stars. The user can comment and rate the restaurant, which all gets stored in the database while also updating to the page immediately. 
@@ -31,6 +32,8 @@
 2. Querying the database correctly was a challenge at first due to dealing with multiple joins tables in our database. We figured out a way to alias one of the joins tables, which allowed us to query for both 'visited restaurants' and 'want to visit restaurants' at the same time. We ended up utilizing this strategy for many other queries, including the individual pages for the restaurants. 
 
 Notable Code: 
+Fetch request for removing a visited restaurant from a user's page. 
+
 ```
 const removeVisitedButton = document.querySelectorAll(".remove-visited-button");
 const visitedRestaurantInfo = document.querySelectorAll(".visited-restaurant");
