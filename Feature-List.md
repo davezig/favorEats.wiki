@@ -23,15 +23,7 @@ MVP features
 ## 6. Reviews
 - Logged in users may leave reviews on restaurants
 
-## 7. A production README file for your GitHub repository containing
-- Brief explanation of what the app is and does
-- Link to live site
-- Link to wiki docs
-- Discussion of technologies used
-- Discussion of two features that show off the team's technical abilities
-- Discussion of both challenges faced and the way the team solved them
-- Code snippets to highlight the best code
-## 8. BONUS
+## 7. BONUS
 - BONUS: Search across multiple models
 - BONUS: Tags *-filter*
 - BONUS: Users can filter/search for restaurants
