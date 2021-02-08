@@ -9,8 +9,8 @@ MVP features
 ## 3. Restaurants 
 - Users can visit restaurant links for additional information
 - Home page that displays top restaurants
-- reviews and ratings are displayed on restaurant info page
-- user's reviews show up
+- Reviews and ratings are displayed on restaurant info page
+- User's reviews show up
 ## 4. Restaurant collection 
 - Users can add a restaurant that exists to their profile
 - Logged in users have access to saved tables of visited, favorited, etc. - your restaurants
