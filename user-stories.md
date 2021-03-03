@@ -25,7 +25,7 @@ a form**, so that I can **access my private information**.
 ### Acceptance Criteria
 ​
 1. **Given** that I'm a logged-out user and
-   - **When** I'm on the `/login` route
+- **When** I'm on the `/login` route
    - **Then** there will be a login form with an email and password field and a
      "Login" button to submit the form.
 2. **When** I try to fill out the form with an invalid email and password
