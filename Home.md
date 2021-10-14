@@ -16,6 +16,5 @@ Schema of the PostgresQL database
 # [Frontend Routes](./frontend-routes)
 Routes that return an HTML page that the user can interact with
 
-# [READMEtest](https://github.com/davezig/favorEats/README.md)
-# [README](./README)
+# [README](https://github.com/davezig/favorEats/blob/main/README.md)
 Document outlining our application
