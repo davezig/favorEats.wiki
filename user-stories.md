@@ -142,7 +142,3 @@ as a list on the homepage**.
   - Yes
 - Will the user be able to filter restaurants?
   - Yes
-
-### Acceptance Criteria
-​
-
